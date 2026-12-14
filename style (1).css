@@ -1,0 +1,110 @@
+a{
+    text-decoration: none;
+    color: #FF5200;
+}
+
+
+.logo{
+    background-image: url("resources/images/Borcelle-Photoroom.png-Photoroom.png");
+    height: 400px;
+    background-repeat: no-repeat;
+    background-size: Cover;
+}
+
+.smLogo{
+    
+    height: 150px;
+    width: 150px;
+
+}
+
+.signInBox{
+    background-color: #fff9f9b7;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px 0px rgb(243, 95, 211);
+}
+
+.asignInBox{
+    background-color: #fff9f980;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px 0px rgb(243, 95, 211);
+}
+
+.signUpBox{
+    background-color: #fff9f962;
+    box-shadow: 0px 0px 10px 0px rgb(243, 95, 211);
+}
+
+.adminSignInBox{
+    background-image: url("resources/images/b9.png");
+    height: 100vh;
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.signUpBackground{
+    background-image: url("resources/images/b1.jpg");
+    height: 100vh;
+    background-position:center;
+    /* background-repeat: no-repeat; */
+    background-size: cover;
+}
+
+.adminLogo{
+    background-image: url("resources/images/Borcelle-Photoroom.png-Photoroom.png");
+    height: 150px;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+}
+
+.backgroundImg{
+    background-image: url("resources/images/cakebackground.jpg");
+    height: 100vh;
+    background-position:bottom;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.ab1{
+    background-color: #FFAF61;
+    /* background-image: url("images/aimg5.svg"); */
+    box-shadow:0px 0px 10px 0px rgba(250, 91, 223, 0.788) ;
+    /* color: bisque; */
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 200px;
+   
+
+}
+
+
+@font-face {
+    font-family: "QuickSandMedium";
+    src: url(resources/fonts/Quicksand-Medium.ttf);
+}
+
+@font-face {
+    font-family:"Pacifico-Regular" ;
+    src: url(resources/fonts/Pacifico-Regular.ttf);
+}
+
+@font-face {
+    font-family: "Rubik";
+    src: url(resources/fonts/Rubik-Regular.ttf);
+}
+
+@font-face {
+    font-family: "UbuntuSansMono";
+    src: url(resources/fonts/UbuntuSansMono-VariableFont_wght.ttf);
+}
+
+
+*{
+    font-family: "QuickSandMedium";
+}
+
