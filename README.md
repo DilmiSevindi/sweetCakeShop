@@ -42,7 +42,6 @@ The project demonstrates practical full-stack development skills, including fron
 - **Administrative Management:** Provides an interface for managing bakery operations.
 - **Centralized Administration:** Separates administrative functionality from the customer-facing storefront.
 
-*Specific administrative operations depend on the functionality implemented in the application.*
 
 ### 🔌 Integrations
 
@@ -189,8 +188,6 @@ flowchart TD
     style S fill:#e8f5e9,stroke:#43a047,color:#333
     style M fill:#fff3e0,stroke:#fb8c00,color:#333
 ```
-
-*This is a logical workflow representation. The actual payment callback, verification, and order-status handling should reflect your implemented PayHere integration.*
 
 ---
 
